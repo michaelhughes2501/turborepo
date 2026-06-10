@@ -6,7 +6,7 @@
   "main": "index.js",
   "dependencies": {
     "@foobar/utils": "*",
-    "uuid": "9.0.1"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.145",
