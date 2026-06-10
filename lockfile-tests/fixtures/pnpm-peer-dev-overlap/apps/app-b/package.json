@@ -4,6 +4,6 @@
   "private": true,
   "dependencies": {
     "pkg-a": "workspace:*",
-    "uuid": "^11.0.0"
+    "uuid": "^14.0.0"
   }
 }
