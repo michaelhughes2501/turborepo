@@ -32,7 +32,7 @@
     "pino": "^10.1.0",
     "pino-pretty": "catalog:",
     "prom-client": "catalog:",
-    "sharp": "^0.34.5",
+    "sharp": "^0.35.0",
     "stripe": "^18.0.0",
     "zod": "catalog:zod4"
   },
